@@ -62,6 +62,8 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - Ran into UUID issue, decided to set default if there is none to generate a random UUID.
 - JSONB Syntax - there was confusion between single quotes and JSON format.
 
+**Demo** 
+https://youtu.be/4uc9YTbF57Y
 ---
 
 ## Week 3 - Building "StreamFlix" & The Big Data Threshold 
