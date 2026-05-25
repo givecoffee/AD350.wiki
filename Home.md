@@ -14,7 +14,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-## Week 1 — Supabase provisioning and environment setup
+## Week 1 - Supabase provisioning and environment setup
 
 **Focus:** Stand up the Postgres instance on Supabase and confirm the local dev environment matches the assignment requirements.
 
