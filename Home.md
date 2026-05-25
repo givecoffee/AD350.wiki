@@ -82,7 +82,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-## Week 4 - Example
+## Week 4 - Building the Referential Bridge
 
 **Focus:** 
 
