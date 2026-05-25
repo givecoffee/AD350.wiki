@@ -14,7 +14,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-## Week 1 - Supabase provisioning and environment setup
+### Week 1 - Supabase provisioning and environment setup
 
 **Focus:** Stand up the Postgres instance on Supabase and confirm the local dev environment matches the assignment requirements.
 
@@ -37,7 +37,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-## Week 2 - Mapping Real World Data to Postgres Types
+### Week 2 - Mapping Real World Data to Postgres Types
 
 **Focus:** Design and implement PostgreSQL schema for plant management, demonstrate proper data type selection, document type justifications, and create comprehensive SQL examples.
 
@@ -62,7 +62,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-## Week 3 - Building "StreamFlix" & The Big Data Threshold 
+### Week 3 - Building "StreamFlix" & The Big Data Threshold 
 
 **Focus:** Build StreamFlix schema with movies table, handle schema evolution through ALTER/RENAME operations, and explain vertical vs horizontal scaling for high-velocity data.
 
@@ -90,7 +90,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-## Week 4 - Building the Referential Bridge
+### Week 4 - Building the Referential Bridge
 
 **Focus:** Implement foreign key constraints between movies and ratings tables to prevent orphaned records and demonstrate referential integrity protection.
 
@@ -118,7 +118,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 --- 
 
-## Week 5 - Supabase Performance Tuning
+### Week 5 - Supabase Performance Tuning
 
 **Focus:** Generate 1 million test ratings, establish baseline query performance with EXPLAIN ANALYZE, create B-Tree index, and measure massive speedup.
 
@@ -146,7 +146,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-## Week 6 — StreamFlix extra features (JSONB movie metadata)
+### Week 6 — StreamFlix extra features (JSONB movie metadata)
 
 **Focus:** Extend the existing movies table with a flexible JSONB details column to handle varying metadata without rigid schema changes.
 
@@ -176,7 +176,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-## Week 7 - The StreamFlix "Curation & Clean-up" Challenge
+### Week 7 - The StreamFlix "Curation & Clean-up" Challenge
 
 **Focus:** Write precise PostgreSQL filtering queries using BETWEEN for date ranges, ILIKE for case-insensitive pattern matching, and IS NULL for data quality audits.
 
@@ -204,7 +204,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-## Week 8 - The StreamFlix "User Engagement" Analytics Challenge
+### Week 8 - The StreamFlix "User Engagement" Analytics Challenge
 
 **Focus:** Write INNER JOIN, LEFT JOIN, and FULL OUTER JOIN queries to connect movies and ratings tables, revealing active reviews, unreviewed movies, and orphaned data.
 
