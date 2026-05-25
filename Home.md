@@ -49,8 +49,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 **Pull Requests**
 - https://github.com/givecoffee/AD350/pull/30
-- 2
-- 3
+- https://github.com/givecoffee/AD350/pull/31
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/schema/week2-type-analysis
