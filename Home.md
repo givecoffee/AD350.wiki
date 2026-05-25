@@ -37,6 +37,23 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
+## Week 2 - Mapping Real World Data to Postgres Types
+
+**Focus:** Design and implement PostgreSQL schema for plant management, demonstrate proper data type selection, document type justifications, and create comprehensive SQL examples.
+
+**GitHub Issues**
+- 
+
+**Pull Requests**
+- 
+
+**Branches**
+- 
+
+**Notes**
+- 
+
+---
 
 ## Week 6 — StreamFlix extra features (JSONB movie metadata)
 
