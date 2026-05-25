@@ -80,7 +80,11 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - 
 
 **Branches**
-- 
+- https://github.com/givecoffee/AD350/tree/%60feature%2Fweek3-streamflix-movies-schema%60
+- https://github.com/givecoffee/AD350/tree/feature%2Fweek3-alter-rename-columns
+- https://github.com/givecoffee/AD350/tree/feature%2Fweek3-temporary-session-table
+- https://github.com/givecoffee/AD350/tree/demo%2Fweek3-truncate-drop-comparison
+- https://github.com/givecoffee/AD350/tree/docs%2Fweek3-big-data-scaling-strategy
 
 **Notes**
 - 
