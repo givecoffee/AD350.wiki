@@ -42,13 +42,20 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 **Focus:** Design and implement PostgreSQL schema for plant management, demonstrate proper data type selection, document type justifications, and create comprehensive SQL examples.
 
 **GitHub Issues**
-- 
+- https://github.com/givecoffee/AD350/issues/6
+- https://github.com/givecoffee/AD350/issues/7
+- https://github.com/givecoffee/AD350/issues/8
+- https://github.com/givecoffee/AD350/issues/9
 
 **Pull Requests**
+- https://github.com/givecoffee/AD350/pull/30
 - 
 
 **Branches**
-- 
+- https://github.com/givecoffee/AD350/tree/schema/week2-type-analysis
+- https://github.com/givecoffee/AD350/tree/schema/week2-plants-table
+- https://github.com/givecoffee/AD350/tree/test%2Fweek2-sample-data
+- https://github.com/givecoffee/AD350/tree/docs%2Fweek2-submission
 
 **Notes**
 - 
