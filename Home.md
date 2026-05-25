@@ -58,9 +58,30 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/tree/docs%2Fweek2-submission
 
 **Notes**
+- Ran into UUID issue, decided to set default if there is none to generate a random UUID
+- JSONB Syntax - there was confusion between single quotes and JSON format
+
+---
+
+## Week 3 - Building "StreamFlix" & The Big Data Threshold 
+
+**Focus:** 
+
+**GitHub Issues**
+- 
+
+**Pull Requests**
+- 
+- 
+
+**Branches**
+- 
+
+**Notes**
 - 
 
 ---
+
 
 ## Week 6 — StreamFlix extra features (JSONB movie metadata)
 
