@@ -154,7 +154,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-### Week 6 — StreamFlix extra features (JSONB movie metadata)
+### Week 6 - StreamFlix extra features (JSONB movie metadata)
 
 **Focus:** Extend the existing movies table with a flexible JSONB details column to handle varying metadata without rigid schema changes.
 
