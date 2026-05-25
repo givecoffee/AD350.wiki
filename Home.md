@@ -49,23 +49,22 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 **Pull Requests**
 - https://github.com/givecoffee/AD350/pull/30
-- 
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/schema/week2-type-analysis
 - https://github.com/givecoffee/AD350/tree/schema/week2-plants-table
-- https://github.com/givecoffee/AD350/tree/test%2Fweek2-sample-data
-- https://github.com/givecoffee/AD350/tree/docs%2Fweek2-submission
+- https://github.com/givecoffee/AD350/tree/test/week2-sample-data
+- https://github.com/givecoffee/AD350/tree/docs/week2-submission
 
 **Notes**
-- Ran into UUID issue, decided to set default if there is none to generate a random UUID
-- JSONB Syntax - there was confusion between single quotes and JSON format
+- Ran into UUID issue, decided to set default if there is none to generate a random UUID.
+- JSONB Syntax - there was confusion between single quotes and JSON format.
 
 ---
 
 ## Week 3 - Building "StreamFlix" & The Big Data Threshold 
 
-**Focus:** Build a schema that can track movies, handle a sudden rebranding of your data columns, and demonstrate how you would manage a massive influx of temporary "watch-session" data.
+**Focus:** Build StreamFlix schema with movies table, handle schema evolution through ALTER/RENAME operations, and explain vertical vs horizontal scaling for high-velocity data.
 
 **GitHub Issues**
 - https://github.com/givecoffee/AD350/issues/10
@@ -74,20 +73,20 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/13
 - https://github.com/givecoffee/AD350/issues/14
 
-
 **Pull Requests**
-- 
 - 
 
 **Branches**
-- https://github.com/givecoffee/AD350/tree/%60feature%2Fweek3-streamflix-movies-schema%60
-- https://github.com/givecoffee/AD350/tree/feature%2Fweek3-alter-rename-columns
-- https://github.com/givecoffee/AD350/tree/feature%2Fweek3-temporary-session-table
-- https://github.com/givecoffee/AD350/tree/demo%2Fweek3-truncate-drop-comparison
-- https://github.com/givecoffee/AD350/tree/docs%2Fweek3-big-data-scaling-strategy
+- https://github.com/givecoffee/AD350/tree/feature/week3-streamflix-movies-schema
+- https://github.com/givecoffee/AD350/tree/feature/week3-alter-rename-columns
+- https://github.com/givecoffee/AD350/tree/feature/week3-temporary-session-table
+- https://github.com/givecoffee/AD350/tree/demo/week3-truncate-drop-comparison
+- https://github.com/givecoffee/AD350/tree/docs/week3-big-data-scaling-strategy
 
 **Notes**
-- 
+- TRUNCATE vs DROP finally made sense—one keeps the table structure alive, the other completely nukes it from orbit.
+- Temporary tables disappear after session ends, perfect for tracking active users without polluting the main schema.
+- 500M events/hour is where Postgres starts sweating—that's when you bail to Spark for horizontal scaling instead of throwing more RAM at a single box.
 
 ---
 
@@ -243,4 +242,4 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 **Pull requests** reference the issue they close with `Closes #N` in the description so the issue auto-closes on merge.
 
-**Wiki updates** happen at the end of each week as part of the dev update. 
+**Wiki updates** happen at the end of each week as part of the dev update. If a week's section is still showing placeholder text, that week hasn't been wrapped up yet.
