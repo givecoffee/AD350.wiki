@@ -65,10 +65,15 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ## Week 3 - Building "StreamFlix" & The Big Data Threshold 
 
-**Focus:** 
+**Focus:** Build a schema that can track movies, handle a sudden rebranding of your data columns, and demonstrate how you would manage a massive influx of temporary "watch-session" data.
 
 **GitHub Issues**
-- 
+- https://github.com/givecoffee/AD350/issues/10
+- https://github.com/givecoffee/AD350/issues/11
+- https://github.com/givecoffee/AD350/issues/12
+- https://github.com/givecoffee/AD350/issues/13
+- https://github.com/givecoffee/AD350/issues/14
+
 
 **Pull Requests**
 - 
