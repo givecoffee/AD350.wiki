@@ -4,13 +4,14 @@ Week-by-week tracking of issues, pull requests, branches, and notes for the AD35
 
 ## Topics
 
-- **Focus** — the main thing the week was about, in one line
-- **GitHub Issues** — every issue opened or worked on that week
-- **Pull Requests** — every PR opened, merged, or reviewed
-- **Branches** — branches created for the week's work
-- **Notes** — anything worth remembering (decisions made, things that broke, what carried over to the next week)
+- **Focus** - the main thing the week was about, in one line
+- **GitHub Issues** - every issue opened or worked on that week
+- **Pull Requests** - every PR opened, merged, or reviewed
+- **Branches** - branches created for the week's work
+- **Notes** - anything worth remembering (decisions made, things that broke, what carried over to the next week)
+- **Demos** - Walkthroughs of the assignments and any visual information
 
-Links go to GitHub directly. If a link 404s, the branch was probably deleted after merge — that's expected.
+Links go to GitHub directly. If a link 404s, the branch was probably deleted after merge.
 
 ---
 
