@@ -49,6 +49,8 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 **Pull Requests**
 - https://github.com/givecoffee/AD350/pull/30
+- 2
+- 3
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/schema/week2-type-analysis
@@ -74,7 +76,9 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/14
 
 **Pull Requests**
-- 
+- 1
+- 2
+- 3
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week3-streamflix-movies-schema
@@ -102,7 +106,9 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/19
 
 **Pull Requests**
-- 
+- 1
+- 2
+- 3
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week4-ratings-foreign-key
@@ -130,7 +136,9 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/24
 
 **Pull Requests**
-- 
+- 1
+- 2
+- 3
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/test/week5-seed-million-ratings
@@ -158,7 +166,9 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/29
 
 **Pull Requests**
-- 
+- 1
+- 2
+- 3
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week6-jsonb-details-column
@@ -188,7 +198,9 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/34
 
 **Pull Requests**
-- 
+- 1
+- 2
+- 3
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/test/week7-standardized-catalog-seed
@@ -216,7 +228,9 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/39
 
 **Pull Requests**
-- 
+- 1
+- 2
+- 3
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/test/week8-ratings-table-seed
