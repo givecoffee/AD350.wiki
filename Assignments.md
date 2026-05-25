@@ -1,6 +1,0 @@
-- Week 1: First Cloud Database
-- Week 2: Mapping Real-World Data to Postgres Types  
-- Week 3: Building "StreamFlix" & The Big Data Threshold 
-- Week 4: Building the Referential Bridge 
-- Week 5: Supabase Performance Tuning
-- Week 6: StreamFlix Extra Features
