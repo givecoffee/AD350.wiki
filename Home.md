@@ -40,6 +40,7 @@ Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/setti
 ---
 
 ## Week 2 - Mapping Real World Data to Postgres Types
+Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/mapping-real-data 
 
 **Focus:** Design and implement PostgreSQL schema for plant management, demonstrate proper data type selection, document type justifications, and create comprehensive SQL examples.
 
@@ -65,6 +66,7 @@ Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/setti
 
 **Demo** 
 https://youtu.be/4uc9YTbF57Y
+
 ---
 
 ## Week 3 - Building "StreamFlix" & The Big Data Threshold 
