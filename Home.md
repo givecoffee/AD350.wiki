@@ -69,7 +69,8 @@ https://youtu.be/4uc9YTbF57Y
 
 ---
 
-## Week 3 - Building "StreamFlix" & The Big Data Threshold 
+## Week 3 - Building "StreamFlix" & The Big Data Threshold
+Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/building-streamflix-bigdata 
 
 **Focus:** Build StreamFlix schema with movies table, handle schema evolution through ALTER/RENAME operations, and explain vertical vs horizontal scaling for high-velocity data.
 
