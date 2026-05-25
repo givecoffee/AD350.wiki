@@ -14,7 +14,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-### Week 1 - Supabase provisioning and environment setup
+## Week 1 - Supabase provisioning and environment setup
 
 **Focus:** Stand up the Postgres instance on Supabase and confirm the local dev environment matches the assignment requirements.
 
@@ -37,7 +37,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-### Week 2 - Mapping Real World Data to Postgres Types
+## Week 2 - Mapping Real World Data to Postgres Types
 
 **Focus:** Design and implement PostgreSQL schema for plant management, demonstrate proper data type selection, document type justifications, and create comprehensive SQL examples.
 
@@ -49,8 +49,6 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 **Pull Requests**
 - https://github.com/givecoffee/AD350/pull/30
-- 2
-- 3
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/schema/week2-type-analysis
@@ -64,7 +62,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-### Week 3 - Building "StreamFlix" & The Big Data Threshold 
+## Week 3 - Building "StreamFlix" & The Big Data Threshold 
 
 **Focus:** Build StreamFlix schema with movies table, handle schema evolution through ALTER/RENAME operations, and explain vertical vs horizontal scaling for high-velocity data.
 
@@ -76,9 +74,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/14
 
 **Pull Requests**
-- 1
-- 2
-- 3
+- 
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week3-streamflix-movies-schema
@@ -88,13 +84,13 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/tree/docs/week3-big-data-scaling-strategy
 
 **Notes**
-- TRUNCATE vs DROP finally made sense—one keeps the table structure alive, the other completely nukes it from orbit.
-- Temporary tables disappear after session ends, perfect for tracking active users without polluting the main schema.
-- 500M events/hour is where Postgres starts sweating—that's when you bail to Spark for horizontal scaling instead of throwing more RAM at a single box.
+- TRUNCATE clears the table but keeps the structure. DROP deletes the whole thing. Took way too long to understand this.
+- Temporary tables vanish when you close the session. Great for tracking who's online without cluttering up the real database.
+- Hit 500M events per hour and Postgres can't keep up anymore. That's when you stop adding more RAM and switch to Spark.
 
 ---
 
-### Week 4 - Building the Referential Bridge
+## Week 4 - Building the Referential Bridge
 
 **Focus:** Implement foreign key constraints between movies and ratings tables to prevent orphaned records and demonstrate referential integrity protection.
 
@@ -106,9 +102,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/19
 
 **Pull Requests**
-- 1
-- 2
-- 3
+- 
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week4-ratings-foreign-key
@@ -118,13 +112,13 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/tree/docs/week4-schema-on-write-vs-read
 
 **Notes**
-- ON DELETE RESTRICT saved us from accidentally nuking ratings when a movie got removed—constraint violations are features, not bugs.
-- Tried inserting a rating for movie_id 9999 and Postgres rightfully told us to get lost. Working as intended.
-- Schema-on-Write (Postgres) forces clean data upfront; Schema-on-Read (Data Lake) lets you dump messy logs fast and figure them out later when you actually need them.
+- ON DELETE RESTRICT stops you from deleting a movie that still has ratings. The error message looks scary but it's actually saving your data.
+- Tried adding a rating for movie_id 9999 (doesn't exist) and got rejected. Foreign key doing its job.
+- Postgres makes you format data before saving it (Schema-on-Write). Data Lakes let you dump raw logs and sort them out later (Schema-on-Read). Pick based on how fast data's coming in.
 
 --- 
 
-### Week 5 - Supabase Performance Tuning
+## Week 5 - Supabase Performance Tuning
 
 **Focus:** Generate 1 million test ratings, establish baseline query performance with EXPLAIN ANALYZE, create B-Tree index, and measure massive speedup.
 
@@ -136,9 +130,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/24
 
 **Pull Requests**
-- 1
-- 2
-- 3
+- 
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/test/week5-seed-million-ratings
@@ -148,13 +140,13 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/tree/docs/week5-performance-report
 
 **Notes**
-- Sequential Scan on 1M rows took forever—Postgres was checking every single row like a caveman counting on his fingers.
-- B-Tree index cut execution time by 88%—turns out binary search beats brute force. Who knew.
-- Indexes aren't free lunch—they slow down writes and eat storage, but for read-heavy dashboards they're absolutely worth it.
+- Sequential Scan checked all 1 million rows one by one. Took forever. Like searching for a book by reading every page in the library.
+- Added a B-Tree index and query time dropped by 88%. Binary search is faster than checking everything. Obvious in hindsight.
+- Indexes make reads faster but writes slower. Also take up disk space. Worth it if you're querying more than inserting.
 
 ---
 
-### Week 6 - StreamFlix extra features (JSONB movie metadata)
+## Week 6 — StreamFlix extra features (JSONB movie metadata)
 
 **Focus:** Extend the existing movies table with a flexible JSONB details column to handle varying metadata without rigid schema changes.
 
@@ -166,9 +158,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/29
 
 **Pull Requests**
-- 1
-- 2
-- 3
+- 
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week6-jsonb-details-column
@@ -178,15 +168,15 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/tree/docs/week6-jsonb-vs-rigid-schema
 
 **Notes**
-- Schema change is purely additive: `ALTER TABLE movies ADD COLUMN details JSONB`. Rollback is a single `DROP COLUMN`.
-- `->` returns JSON, `->>` returns text. Mixing them up in a `WHERE` clause fails silently because the types don't match.
-- Containment operator `@>` is the cleanest way to query JSONB arrays: `details->'cast' @> '["Brad Pitt"]'` reads almost like English.
-- GIN indexes are the right index type for JSONB containment queries. B-tree won't help.
-- JSONB beats "Swiss Cheese" tables full of NULL columns—each movie stores only what it actually needs instead of leaving 50 empty fields.
+- Adding the JSONB column is just ALTER TABLE. Rolling back is DROP COLUMN. Simple.
+- Arrow operator `->` gives you JSON. Double arrow `->>` gives you text. Used the wrong one in a WHERE clause and nothing worked. Silent failure is the worst.
+- The `@>` operator checks if JSON contains something. `details->'cast' @> '["Brad Pitt"]'` actually makes sense when you read it.
+- Need a GIN index for JSONB queries. B-Tree doesn't work here.
+- JSONB stops you from making tables full of empty NULL columns. Each movie only stores what it needs.
 
 ---
 
-### Week 7 - The StreamFlix "Curation & Clean-up" Challenge
+## Week 7 - The StreamFlix "Curation & Clean-up" Challenge
 
 **Focus:** Write precise PostgreSQL filtering queries using BETWEEN for date ranges, ILIKE for case-insensitive pattern matching, and IS NULL for data quality audits.
 
@@ -198,9 +188,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/34
 
 **Pull Requests**
-- 1
-- 2
-- 3
+- 
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/test/week7-standardized-catalog-seed
@@ -210,13 +198,13 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/tree/docs/week7-null-handling-explained
 
 **Notes**
-- BETWEEN is inclusive on both ends—1990 AND 1999 catches both years, not just 1991-1998.
-- ILIKE is PostgreSQL's gift to humanity—case-insensitive pattern matching without wrestling with LOWER() everywhere.
-- `WHERE rating = NULL` returns zero rows every time because NULL = NULL is UNKNOWN, not TRUE. Three-valued logic strikes again. Always use `IS NULL`.
+- BETWEEN includes both ends. So 1990 AND 1999 gets you both 1990 and 1999, not just everything in between.
+- ILIKE does case-insensitive matching in Postgres. No more wrapping everything in LOWER() just to search.
+- `WHERE rating = NULL` never works. NULL equals NULL is UNKNOWN, not TRUE. SQL has three-valued logic and it's weird. Use `IS NULL` instead.
 
 ---
 
-### Week 8 - The StreamFlix "User Engagement" Analytics Challenge
+## Week 8 - The StreamFlix "User Engagement" Analytics Challenge
 
 **Focus:** Write INNER JOIN, LEFT JOIN, and FULL OUTER JOIN queries to connect movies and ratings tables, revealing active reviews, unreviewed movies, and orphaned data.
 
@@ -228,9 +216,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/issues/39
 
 **Pull Requests**
-- 1
-- 2
-- 3
+- 
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/test/week8-ratings-table-seed
@@ -240,9 +226,9 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - https://github.com/givecoffee/AD350/tree/docs/week8-join-types-comparison
 
 **Notes**
-- INNER JOIN is the intersection—only shows rows where both tables have a match. Everything else gets tossed.
-- LEFT JOIN keeps all rows from the left table and fills NULLs where the right table has nothing. Perfect for finding gaps.
-- FULL OUTER JOIN is the union—everything from both tables shows up, orphans and all. Use this when you need the complete picture for data integrity audits.
+- INNER JOIN only shows rows that match in both tables. Everything else gets left out.
+- LEFT JOIN keeps everything from the left table. If the right table has nothing, you get NULLs. Good for finding what's missing.
+- FULL OUTER JOIN shows everything from both tables. All the matches, all the orphans, all the gaps. Use it when you need to see the whole mess.
 
 ---
 
