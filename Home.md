@@ -82,7 +82,42 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
+## Week 4 - 
 
+**Focus:** 
+
+**GitHub Issues**
+- 
+
+**Pull Requests**
+- 
+- 
+
+**Branches**
+- 
+
+**Notes**
+- 
+--- 
+
+## Week 5 - 
+
+**Focus:** 
+
+**GitHub Issues**
+- 
+
+**Pull Requests**
+- 
+- 
+
+**Branches**
+- 
+
+**Notes**
+- 
+
+---
 ## Week 6 — StreamFlix extra features (JSONB movie metadata)
 
 **Focus:** Extend the existing `movies` table with a flexible JSONB `details` column to handle per-movie metadata that varies a lot between titles. Build out the query patterns needed to read it cleanly.
