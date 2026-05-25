@@ -16,6 +16,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 ---
 
 ## Week 1 - Supabase provisioning and environment setup
+Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/setting-up-supabase 
 
 **Focus:** Stand up the Postgres instance on Supabase and confirm the local dev environment matches the assignment requirements.
 
