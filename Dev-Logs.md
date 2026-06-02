@@ -1,4 +1,4 @@
-# DEVLOG: AD350 Database Technology
+# Dev Logs: AD350 Database Technology
 ---
 
 ### Week 1: No SSH Required
