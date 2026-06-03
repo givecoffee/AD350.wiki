@@ -16,7 +16,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 ---
 
 ## Week 1 - Supabase provisioning and environment setup
-Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/setting-up-supabase 
+Repo: https://github.com/givecoffee/AD350/tree/main/assignments/setting-up-supabase 
 
 **Focus:** Stand up the Postgres instance on Supabase and confirm the local dev environment matches the assignment requirements.
 
@@ -40,7 +40,7 @@ Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/setti
 ---
 
 ## Week 2 - Mapping Real World Data to Postgres Types
-Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/mapping-real-data 
+Repo: https://github.com/givecoffee/AD350/tree/main/assignments/mapping-real-data 
 
 **Focus:** Design and implement PostgreSQL schema for plant management, demonstrate proper data type selection, document type justifications, and create comprehensive SQL examples.
 
@@ -72,7 +72,7 @@ https://youtu.be/4uc9YTbF57Y
 ---
 
 ## Week 3 - Building "StreamFlix" & The Big Data Threshold
-Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/building-streamflix-bigdata 
+Repo: https://github.com/givecoffee/AD350/tree/main/assignments/building-streamflix-bigdata 
 
 **Focus:** Build StreamFlix schema with movies table, handle schema evolution through ALTER/RENAME operations, and explain vertical vs horizontal scaling for high-velocity data.
 
@@ -103,6 +103,7 @@ Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/build
 ---
 
 ## Week 4 - Building the Referential Bridge
+Repo: https://github.com/givecoffee/AD350/tree/main/assignments/building-referential-bridge
 
 **Focus:** Implement foreign key constraints between movies and ratings tables to prevent orphaned records and demonstrate referential integrity protection.
 
