@@ -53,6 +53,8 @@ Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/mappi
 **Pull Requests**
 - https://github.com/givecoffee/AD350/pull/30
 - https://github.com/givecoffee/AD350/pull/31
+- https://github.com/givecoffee/AD350/pull/32
+- https://github.com/givecoffee/AD350/pull/33
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/schema/week2-type-analysis
@@ -82,9 +84,9 @@ Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/build
 - https://github.com/givecoffee/AD350/issues/14
 
 **Pull Requests**
-- 1
-- 2
-- 3
+- https://github.com/givecoffee/AD350/pull/34
+- https://github.com/givecoffee/AD350/pull/35
+- https://github.com/givecoffee/AD350/pull/36
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week3-streamflix-movies-schema
@@ -112,9 +114,10 @@ Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/build
 - https://github.com/givecoffee/AD350/issues/19
 
 **Pull Requests**
-- 1
-- 2
-- 3
+- https://github.com/givecoffee/AD350/pull/38
+- https://github.com/givecoffee/AD350/pull/39
+- https://github.com/givecoffee/AD350/pull/40
+- https://github.com/givecoffee/AD350/pull/41
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week4-ratings-foreign-key
