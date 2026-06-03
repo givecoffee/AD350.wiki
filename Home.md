@@ -121,10 +121,10 @@ Assignment Repo: https://github.com/givecoffee/AD350/tree/main/assignments/build
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week4-ratings-foreign-key
-- https://github.com/givecoffee/AD350/tree/test/week4-seed-ratings-data
-- https://github.com/givecoffee/AD350/tree/test/week4-illegal-insert
+- https://github.com/givecoffee/AD350/tree/data/week4-seed-movies-ratings
+- https://github.com/givecoffee/AD350/tree/test/week4-foreign-key-validation
 - https://github.com/givecoffee/AD350/tree/test/week4-protected-delete
-- https://github.com/givecoffee/AD350/tree/docs/week4-schema-on-write-vs-read
+- https://github.com/givecoffee/AD350/tree/docs/week4-wearehouse-lake-comparison
 
 **Notes**
 - ON DELETE RESTRICT stops you from deleting a movie that still has ratings. The error message looks scary but it's actually saving your data.
