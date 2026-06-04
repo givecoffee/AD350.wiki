@@ -1,7 +1,6 @@
 # AD350 Practicum Wiki
 
-Week-by-week tracking of issues, pull requests, branches, and notes for the AD350 coursework hosted at [[givecoffee/AD350](https://github.com/givecoffee/AD350)](https://github.com/givecoffee/AD350).
-
+Week-by-week tracking of issues, pull requests, branches, and notes for the AD350 coursework hosted at [givecoffee/AD350](https://github.com/givecoffee/AD350). 
 ## Topics
 
 - **Focus** - the main thing the week was about, in one line
