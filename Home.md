@@ -158,8 +158,9 @@ Demo: https://youtu.be/kgHVkP4GGSc
 
 **Pull Requests**
 - https://github.com/givecoffee/AD350/pull/49
-- 2
-- 3
+- https://github.com/givecoffee/AD350/pull/50
+- https://github.com/givecoffee/AD350/pull/51
+- https://github.com/givecoffee/AD350/pull/52
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/perf%2Fweek5-baseline-millions-rows
