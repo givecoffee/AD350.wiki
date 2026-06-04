@@ -105,6 +105,9 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/building-streamf
 - Temporary tables vanish when you close the session. Great for tracking who's online without cluttering up the real database.
 - Hit 500M events per hour and Postgres can't keep up anymore. That's when you stop adding more RAM and switch to Spark.
 
+** Demo**
+https://youtu.be/NRHhZ1cdLwY
+
 **Time Spent** 
 2 Hours
 
@@ -139,6 +142,9 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/building-referen
 - ON DELETE RESTRICT stops you from deleting a movie that still has ratings. The error message looks scary but it's actually saving your data.
 - Tried adding a rating for movie_id 9999 (doesn't exist) and got rejected. Foreign key doing its job.
 - Postgres makes you format data before saving it (Schema-on-Write). Data Lakes let you dump raw logs and sort them out later (Schema-on-Read). Pick based on how fast data's coming in.
+
+** Demo**
+https://youtu.be/kgHVkP4GGSc
 
 **Time Spent** 
 2 Hours
