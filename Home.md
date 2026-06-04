@@ -149,6 +149,8 @@ Demo: https://youtu.be/kgHVkP4GGSc
 
 ## Week 5 - Supabase Performance Tuning
 
+Repo: https://github.com/givecoffee/AD350/tree/main/assignments/performance-tuning
+
 **Focus:** Generate 1 million test ratings, establish baseline query performance with EXPLAIN ANALYZE, create B-Tree index, and measure massive speedup.
 
 **GitHub Issues**
@@ -171,6 +173,10 @@ Demo: https://youtu.be/kgHVkP4GGSc
 - Sequential Scan checked all 1 million rows one by one. Took forever. Like searching for a book by reading every page in the library.
 - Added a B-Tree index and query time dropped by 88%. Binary search is faster than checking everything. Obvious in hindsight.
 - Indexes make reads faster but writes slower. Also take up disk space. Worth it if you're querying more than inserting.
+
+
+**Time Spent** 
+2 Hours
 
 ---
 
