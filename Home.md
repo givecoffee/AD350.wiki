@@ -37,6 +37,9 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/setting-up-supab
 - Provisioned the Supabase Postgres instance and confirmed connection from local tooling.
 - Locked in version check workflow so later weeks don't drift on Postgres or psql versions.
 
+**Time Spent** 
+1 Hour
+
 ---
 
 ## Week 2 - Mapping Real World Data to Postgres Types
@@ -69,6 +72,8 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/mapping-real-dat
 **Demo** 
 https://youtu.be/4uc9YTbF57Y
 
+**Time Spent** 
+2 Hours
 ---
 
 ## Week 3 - Building "StreamFlix" & The Big Data Threshold
@@ -99,6 +104,9 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/building-streamf
 - TRUNCATE clears the table but keeps the structure. DROP deletes the whole thing. Took way too long to understand this.
 - Temporary tables vanish when you close the session. Great for tracking who's online without cluttering up the real database.
 - Hit 500M events per hour and Postgres can't keep up anymore. That's when you stop adding more RAM and switch to Spark.
+
+**Time Spent** 
+2 Hours
 
 ---
 
@@ -131,6 +139,9 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/building-referen
 - ON DELETE RESTRICT stops you from deleting a movie that still has ratings. The error message looks scary but it's actually saving your data.
 - Tried adding a rating for movie_id 9999 (doesn't exist) and got rejected. Foreign key doing its job.
 - Postgres makes you format data before saving it (Schema-on-Write). Data Lakes let you dump raw logs and sort them out later (Schema-on-Read). Pick based on how fast data's coming in.
+
+**Time Spent** 
+2 Hours
 
 --- 
 
