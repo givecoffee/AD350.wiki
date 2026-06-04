@@ -72,6 +72,7 @@ Demo: https://youtu.be/4uc9YTbF57Y
 
 **Time Spent** 
 2 Hours
+
 ---
 
 ## Week 3 - Building "StreamFlix" & The Big Data Threshold
