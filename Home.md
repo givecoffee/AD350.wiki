@@ -120,7 +120,6 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/building-referen
 - https://github.com/givecoffee/AD350/issues/16
 - https://github.com/givecoffee/AD350/issues/17
 - https://github.com/givecoffee/AD350/issues/18
-- https://github.com/givecoffee/AD350/issues/19
 
 **Pull Requests**
 - https://github.com/givecoffee/AD350/pull/38
@@ -152,11 +151,9 @@ Demo: https://youtu.be/kgHVkP4GGSc
 **Focus:** Generate 1 million test ratings, establish baseline query performance with EXPLAIN ANALYZE, create B-Tree index, and measure massive speedup.
 
 **GitHub Issues**
+- https://github.com/givecoffee/AD350/issues/19
 - https://github.com/givecoffee/AD350/issues/20
 - https://github.com/givecoffee/AD350/issues/21
-- https://github.com/givecoffee/AD350/issues/22
-- https://github.com/givecoffee/AD350/issues/23
-- https://github.com/givecoffee/AD350/issues/24
 
 **Pull Requests**
 - 1
@@ -164,11 +161,9 @@ Demo: https://youtu.be/kgHVkP4GGSc
 - 3
 
 **Branches**
-- https://github.com/givecoffee/AD350/tree/test/week5-seed-million-ratings
-- https://github.com/givecoffee/AD350/tree/perf/week5-baseline-explain-analyze
-- https://github.com/givecoffee/AD350/tree/feature/week5-btree-index-score
-- https://github.com/givecoffee/AD350/tree/perf/week5-indexed-verification
-- https://github.com/givecoffee/AD350/tree/docs/week5-performance-report
+- https://github.com/givecoffee/AD350/tree/perf%2Fweek5-baseline-millions-rows
+- https://github.com/givecoffee/AD350/tree/perf%2Fweek5-btree-index-optimization
+- https://github.com/givecoffee/AD350/tree/docs%2Fweek5-performance-report
 
 **Notes**
 - Sequential Scan checked all 1 million rows one by one. Took forever. Like searching for a book by reading every page in the library.
@@ -182,11 +177,10 @@ Demo: https://youtu.be/kgHVkP4GGSc
 **Focus:** Extend the existing movies table with a flexible JSONB details column to handle varying metadata without rigid schema changes.
 
 **GitHub Issues**
+- https://github.com/givecoffee/AD350/issues/22
+- https://github.com/givecoffee/AD350/issues/23
+- https://github.com/givecoffee/AD350/issues/24
 - https://github.com/givecoffee/AD350/issues/25
-- https://github.com/givecoffee/AD350/issues/26
-- https://github.com/givecoffee/AD350/issues/27
-- https://github.com/givecoffee/AD350/issues/28
-- https://github.com/givecoffee/AD350/issues/29
 
 **Pull Requests**
 - 1
@@ -214,11 +208,9 @@ Demo: https://youtu.be/kgHVkP4GGSc
 **Focus:** Write precise PostgreSQL filtering queries using BETWEEN for date ranges, ILIKE for case-insensitive pattern matching, and IS NULL for data quality audits.
 
 **GitHub Issues**
-- https://github.com/givecoffee/AD350/issues/30
-- https://github.com/givecoffee/AD350/issues/31
-- https://github.com/givecoffee/AD350/issues/32
-- https://github.com/givecoffee/AD350/issues/33
-- https://github.com/givecoffee/AD350/issues/34
+- https://github.com/givecoffee/AD350/issues/26
+- https://github.com/givecoffee/AD350/issues/27
+
 
 **Pull Requests**
 - 1
