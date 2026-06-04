@@ -157,7 +157,7 @@ Demo: https://youtu.be/kgHVkP4GGSc
 - https://github.com/givecoffee/AD350/issues/21
 
 **Pull Requests**
-- 1
+- https://github.com/givecoffee/AD350/pull/49
 - 2
 - 3
 
