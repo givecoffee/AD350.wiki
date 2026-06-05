@@ -1,5 +1,7 @@
 # AD350 Practicum Wiki
 
+GitHub Pages website: https://givecoffee.github.io/AD350/index.html 
+
 Week-by-week tracking of issues, pull requests, branches, and notes for the AD350 coursework hosted at [givecoffee/AD350](https://github.com/givecoffee/AD350). 
 ## Topics
 
