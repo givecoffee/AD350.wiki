@@ -148,7 +148,6 @@ Demo: https://youtu.be/kgHVkP4GGSc
 --- 
 
 ## Week 5 - Supabase Performance Tuning
-
 Repo: https://github.com/givecoffee/AD350/tree/main/assignments/performance-tuning
 
 **Focus:** Generate 1 million test ratings, establish baseline query performance with EXPLAIN ANALYZE, create B-Tree index, and measure massive speedup.
@@ -181,6 +180,7 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/performance-tuni
 ---
 
 ## Week 6 - StreamFlix extra features (JSONB movie metadata)
+Repo: https://github.com/givecoffee/AD350/tree/main/assignments/streamflix-extra-features
 
 **Focus:** Extend the existing movies table with a flexible JSONB details column to handle varying metadata without rigid schema changes.
 
