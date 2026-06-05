@@ -198,10 +198,9 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/performance-tuni
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week6-jsonb-details-column
-- https://github.com/givecoffee/AD350/tree/feature/week6-heterogeneous-movie-data
-- https://github.com/givecoffee/AD350/tree/feature/week6-jsonb-query-operators
-- https://github.com/givecoffee/AD350/tree/feature/week6-gin-index-jsonb
-- https://github.com/givecoffee/AD350/tree/docs/week6-jsonb-vs-rigid-schema
+- https://github.com/givecoffee/AD350/tree/feature/week6-json-queries
+- https://github.com/givecoffee/AD350/tree/perf/week6-gin-index
+- https://github.com/givecoffee/AD350/tree/docs%2Fweek6-jsonb-vs-rigid-schema
 
 
 **Notes**
