@@ -192,8 +192,9 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/performance-tuni
 
 **Pull Requests**
 - https://github.com/givecoffee/AD350/pull/53
-- 2
-- 3
+- https://github.com/givecoffee/AD350/pull/54
+- https://github.com/givecoffee/AD350/pull/55
+- https://github.com/givecoffee/AD350/pull/56
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week6-jsonb-details-column
