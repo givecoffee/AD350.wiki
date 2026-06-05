@@ -203,12 +203,18 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/performance-tuni
 - https://github.com/givecoffee/AD350/tree/feature/week6-gin-index-jsonb
 - https://github.com/givecoffee/AD350/tree/docs/week6-jsonb-vs-rigid-schema
 
+
 **Notes**
 - Adding the JSONB column is just ALTER TABLE. Rolling back is DROP COLUMN. Simple.
 - Arrow operator `->` gives you JSON. Double arrow `->>` gives you text. Used the wrong one in a WHERE clause and nothing worked. Silent failure is the worst.
 - The `@>` operator checks if JSON contains something. `details->'cast' @> '["Brad Pitt"]'` actually makes sense when you read it.
 - Need a GIN index for JSONB queries. B-Tree doesn't work here.
 - JSONB stops you from making tables full of empty NULL columns. Each movie only stores what it needs.
+
+Demo: 
+
+**Time Spent** 
+2 Hours
 
 ---
 
