@@ -260,6 +260,7 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/user-engagement
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week8-joins-implementation
+- https://github.com/givecoffee/AD350/tree/docs/week8-joins-comparison  
 
 **Notes**
 - INNER JOIN only shows rows that match in both tables. Everything else gets left out.
