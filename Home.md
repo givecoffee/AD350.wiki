@@ -284,7 +284,8 @@ Repo:
 - https://github.com/givecoffee/AD350/issues/47 
 
 **Pull Requests**
-- 
+- https://github.com/givecoffee/AD350/pull/62
+
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/44-analytics%2Fweek9-group-by-having
