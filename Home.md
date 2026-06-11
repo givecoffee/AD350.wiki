@@ -272,6 +272,27 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/user-engagement
 
 ---
 
+## Week 9 - The StreamFlix "Executive Insights & Catalog Cleanup" 
+Repo: 
+
+**Focus:** 
+
+**GitHub Issues**
+- 
+
+**Pull Requests**
+- 
+
+**Branches**
+- 
+
+**Notes**
+
+
+**Time Spent** 
+2 Hours
+
+---
 ## Conventions
 
 **Issue titles** follow the format used in Week 1: a verb-led description that maps cleanly onto a branch name. Example: _Provision Supabase PostgreSQL instance_ → branch `1-provision-supabase-postgresql-instance`.
