@@ -273,7 +273,7 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/user-engagement
 ---
 
 ## Week 9 - The StreamFlix "Executive Insights & Catalog Cleanup" 
-Repo: 
+Repo: https://github.com/givecoffee/AD350/tree/main/assignments/executive-insights
 
 **Focus:** Students will write precise PostgreSQL queries using aggregation (GROUP BY, HAVING) and conditional logic (CASE, COALESCE) to build clean business intelligence reports in Supabase.
 
@@ -285,7 +285,9 @@ Repo:
 
 **Pull Requests**
 - https://github.com/givecoffee/AD350/pull/62
-
+- https://github.com/givecoffee/AD350/pull/63
+- https://github.com/givecoffee/AD350/pull/64
+- https://github.com/givecoffee/AD350/pull/65
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/44-analytics%2Fweek9-group-by-having
@@ -294,7 +296,8 @@ Repo:
 - https://github.com/givecoffee/AD350/tree/docs%2Fweek9-aggregation-reflection
 
 **Notes**
-
+- Comedy fell below the 7.0 threshold because of a mismatch in IDs so had to RESTART IDENTITY
+- Truncating was successful after resetting IDs to their correct sequence, having to clear the previous rows
 
 **Time Spent** 
 2 Hours
