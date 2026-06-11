@@ -220,30 +220,29 @@ Demo:
 ---
 
 ## Week 7 - The StreamFlix "Curation & Clean-up" Challenge
+Repo: https://github.com/givecoffee/AD350/tree/main/assignments/streamflix-curation 
 
 **Focus:** Write precise PostgreSQL filtering queries using BETWEEN for date ranges, ILIKE for case-insensitive pattern matching, and IS NULL for data quality audits.
 
 **GitHub Issues**
 - https://github.com/givecoffee/AD350/issues/26
-- https://github.com/givecoffee/AD350/issues/27
 
 
 **Pull Requests**
-- 1
-- 2
-- 3
+- https://github.com/givecoffee/AD350/pull/58 
 
 **Branches**
-- https://github.com/givecoffee/AD350/tree/test/week7-standardized-catalog-seed
-- https://github.com/givecoffee/AD350/tree/feature/week7-90s-classics-filter
-- https://github.com/givecoffee/AD350/tree/feature/week7-franchise-keyword-search
-- https://github.com/givecoffee/AD350/tree/feature/week7-null-ratings-audit
-- https://github.com/givecoffee/AD350/tree/docs/week7-null-handling-explained
+- https://github.com/givecoffee/AD350/tree/docs%2Fweek7-null-handling-explained 
 
 **Notes**
 - BETWEEN includes both ends. So 1990 AND 1999 gets you both 1990 and 1999, not just everything in between.
 - ILIKE does case-insensitive matching in Postgres. No more wrapping everything in LOWER() just to search.
 - `WHERE rating = NULL` never works. NULL equals NULL is UNKNOWN, not TRUE. SQL has three-valued logic and it's weird. Use `IS NULL` instead.
+
+Demo: 
+
+**Time Spent** 
+1 Hour
 
 ---
 
