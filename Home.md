@@ -255,7 +255,8 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/user-engagement
 
 **Pull Requests**
 - https://github.com/givecoffee/AD350/pull/59
--
+- https://github.com/givecoffee/AD350/pull/60
+
 
 **Branches**
 - https://github.com/givecoffee/AD350/tree/feature/week8-joins-implementation
