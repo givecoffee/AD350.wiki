@@ -175,7 +175,6 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/performance-tuni
 - Added a B-Tree index and query time dropped by 88%. Binary search is faster than checking everything. Obvious in hindsight.
 - Indexes make reads faster but writes slower. Also take up disk space. Worth it if you're querying more than inserting.
 
-
 **Time Spent** 
 2 Hours
 
@@ -212,7 +211,6 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/streamflix-extra
 - Need a GIN index for JSONB queries. B-Tree doesn't work here.
 - JSONB stops you from making tables full of empty NULL columns. Each movie only stores what it needs.
 
-Demo: 
 
 **Time Spent** 
 2 Hours
@@ -239,7 +237,6 @@ Repo: https://github.com/givecoffee/AD350/tree/main/assignments/streamflix-curat
 - ILIKE does case-insensitive matching in Postgres. No more wrapping everything in LOWER() just to search.
 - `WHERE rating = NULL` never works. NULL equals NULL is UNKNOWN, not TRUE. SQL has three-valued logic and it's weird. Use `IS NULL` instead.
 
-Demo: 
 
 **Time Spent** 
 1 Hour
@@ -247,32 +244,29 @@ Demo:
 ---
 
 ## Week 8 - The StreamFlix "User Engagement" Analytics Challenge
+Repo: https://github.com/givecoffee/AD350/tree/main/assignments/user-engagement 
 
 **Focus:** Write INNER JOIN, LEFT JOIN, and FULL OUTER JOIN queries to connect movies and ratings tables, revealing active reviews, unreviewed movies, and orphaned data.
 
 **GitHub Issues**
-- https://github.com/givecoffee/AD350/issues/35
-- https://github.com/givecoffee/AD350/issues/36
-- https://github.com/givecoffee/AD350/issues/37
-- https://github.com/givecoffee/AD350/issues/38
-- https://github.com/givecoffee/AD350/issues/39
+- https://github.com/givecoffee/AD350/issues/27
+- https://github.com/givecoffee/AD350/issues/28 
+- https://github.com/givecoffee/AD350/issues/43 
 
 **Pull Requests**
-- 1
-- 2
-- 3
+- https://github.com/givecoffee/AD350/pull/59
+-
 
 **Branches**
-- https://github.com/givecoffee/AD350/tree/test/week8-ratings-table-seed
-- https://github.com/givecoffee/AD350/tree/feature/week8-inner-join-active-reviews
-- https://github.com/givecoffee/AD350/tree/feature/week8-left-join-unreviewed-movies
-- https://github.com/givecoffee/AD350/tree/feature/week8-full-outer-join-integrity
-- https://github.com/givecoffee/AD350/tree/docs/week8-join-types-comparison
+- https://github.com/givecoffee/AD350/tree/feature/week8-joins-implementation
 
 **Notes**
 - INNER JOIN only shows rows that match in both tables. Everything else gets left out.
 - LEFT JOIN keeps everything from the left table. If the right table has nothing, you get NULLs. Good for finding what's missing.
 - FULL OUTER JOIN shows everything from both tables. All the matches, all the orphans, all the gaps. Use it when you need to see the whole mess.
+
+**Time Spent** 
+1 Hour
 
 ---
 
